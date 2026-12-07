@@ -17,7 +17,7 @@ services:
 
   music-assistant:
     container_name: music-assistant
-    image: ghcr.io/music-assistant/server:2.10.14
+    image: ghcr.io/music-assistant/server:2.10.15
     restart: unless-stopped
     network_mode: host
     volumes:
